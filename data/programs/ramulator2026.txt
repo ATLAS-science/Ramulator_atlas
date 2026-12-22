@@ -1,0 +1,15 @@
+# Ramulator & DRAM Bender 2026 (1st Ramulator & DRAM Bender), held with ASPLOS 2026
+# source: https://events.safari.ethz.ch/asplos26-ramulator-drambender (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii} [organizer]; Ataberk Olgun {Ataberk Olgun Dblpcifxfdff} [organizer]; Haocong Luo {Haocong Luo Dblpcggxbefa} [organizer]; Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid} [organizer]; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu} [organizer]
+@session Programme | 
+@talk Introduction to DRAM Bender and FPGA-based infrastructures | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}; Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}
+@talk DRAM Bender-enabled research highlights | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}
+@talk DRAM Bender hardware and software overview | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}
+@talk DRAM Bender example use demo | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}
+@talk Attacking DNN Intelligence via Memory-Based Fault Injection | Ranyang Zhou {Ranyang Zhou Dblpdcgxedgb}
+@talk Introduction to Ramulator and memory system simulation | F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii}
+@talk Ramulator-enabled research highlights | F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii}
+@talk Our Experience with Ramulator and DRAM-Bender: Case Studies from DRAMScope and RoMe | Hwayong Nam {Hwayong Nam Dblpddbxibef}

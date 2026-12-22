@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,ramulator2026.txt
+1,2026,talk,Organizing committee,Fatma Nisa Bostanci (organizer); Ataberk Olgun (organizer); Haocong Luo (organizer); Ismail Emir Yuksel (organizer); Onur Mutlu (organizer),Organizers,,ramulator2026.txt
+1,2026,session,Programme,,,,ramulator2026.txt
+1,2026,talk,Introduction to DRAM Bender and FPGA-based infrastructures,Onur Mutlu; Ataberk Olgun,Programme,,ramulator2026.txt
+1,2026,talk,DRAM Bender-enabled research highlights,Ataberk Olgun,Programme,,ramulator2026.txt
+1,2026,talk,DRAM Bender hardware and software overview,Ataberk Olgun,Programme,,ramulator2026.txt
+1,2026,talk,DRAM Bender example use demo,Ataberk Olgun,Programme,,ramulator2026.txt
+1,2026,talk,Attacking DNN Intelligence via Memory-Based Fault Injection,Ranyang Zhou,Programme,,ramulator2026.txt
+1,2026,talk,Introduction to Ramulator and memory system simulation,Fatma Nisa Bostanci,Programme,,ramulator2026.txt
+1,2026,talk,Ramulator-enabled research highlights,Fatma Nisa Bostanci,Programme,,ramulator2026.txt
+1,2026,talk,Our Experience with Ramulator and DRAM-Bender: Case Studies from DRAMScope and RoMe,Hwayong Nam,Programme,,ramulator2026.txt
+2,2026,session,Organizers,,,,ramulator2026b.txt
+2,2026,talk,Organizing committee,Fatma Nisa Bostanci (organizer); Ataberk Olgun (organizer); Haocong Luo (organizer); Ismail Emir Yuksel (organizer); Onur Mutlu (organizer),Organizers,,ramulator2026b.txt
+2,2026,session,Programme,,,,ramulator2026b.txt
+2,2026,talk,"Tools for Evaluating Memory and Memory-Centric Computing: DRAM, Storage, Virtual Memory",Onur Mutlu,Programme,,ramulator2026b.txt
+2,2026,talk,Introduction to DRAM Bender and FPGA-Based Infrastructures for Memory Systems Research,Ataberk Olgun,Programme,,ramulator2026b.txt
+2,2026,talk,DRAM Operations under Cryogenic Temperatures: From Device Physics to DIMM-Level Behavior,Zhaoqiang Bai,Programme,,ramulator2026b.txt
+2,2026,talk,Introduction to Ramulator and Memory System Simulation,Fatma Nisa Bostanci,Programme,,ramulator2026b.txt
+2,2026,talk,Introduction to Ramulator 2.1,Haocong Luo,Programme,,ramulator2026b.txt
+2,2026,talk,Ramulator Research Highlights,Fatma Nisa Bostanci,Programme,,ramulator2026b.txt
+2,2026,talk,"Rethinking Memory System Simulation for Speed, Modularity, and Coverage",Prashant Nair,Programme,,ramulator2026b.txt
+2,2026,talk,From In-House Simulators to Ramulator and DRAM-Bender: Lessons and Implications,Jung Ho Ahn,Programme,,ramulator2026b.txt
+2,2026,talk,ColumnDisturb: Understanding Column-based Read Disturbance in Real DRAM Chips and Implications for Future Systems,Ismail Emir Yuksel,Programme,,ramulator2026b.txt
+2,2026,talk,DRAM Bender Hands-on session,Ataberk Olgun,Programme,,ramulator2026b.txt
+2,2026,talk,Ramulator 2.1 Hands-on session,Haocong Luo,Programme,,ramulator2026b.txt
+3,2026,session,Organizers,,,,ramulator2026c.txt
+3,2026,talk,Organizing committee,Fatma Nisa Bostanci (organizer); Ataberk Olgun (organizer); Haocong Luo (organizer); Ismail Emir Yuksel (organizer); Onur Mutlu (organizer),Organizers,,ramulator2026c.txt
+3,2026,session,Programme,,,,ramulator2026c.txt
+3,2026,talk,"Tools for Evaluating Memory and Memory-Centric Computing: DRAM, Storage, Virtual Memory",Onur Mutlu,Programme,,ramulator2026c.txt
+3,2026,talk,DRAM Bender (Introduction + Research Highlights),Ataberk Olgun,Programme,,ramulator2026c.txt
+3,2026,invited,Realistic DRAM Timing for HLS: Closing the Memory Fidelity Gap with Ramulator-Backed Co-Simulation,Antonino Tumeo,Programme,,ramulator2026c.txt
+3,2026,talk,Introduction to Ramulator and Memory System Simulation,Haocong Luo,Programme,,ramulator2026c.txt
+3,2026,talk,Deep Dive into Ramulator 2.1,Haocong Luo,Programme,,ramulator2026c.txt
+3,2026,paper,Extended Abstract: Re-Evaluating the Real-System Modeling Accuracy of Ramulator 2.0,Fatma Nisa Bostanci; Haocong Luo; Ataberk Olgun; Maria Makeenkova; Geraldo F. Oliveira; Abdullah Giray Yaglikçi; Onur Mutlu,Programme,,ramulator2026c.txt
+3,2026,paper,A Modern Large-Scale Memory Characterization Laboratory,Ataberk Olgun; Haocong Luo; Ismail Emir Yuksel; Fatma Nisa Bostanci; Abdullah Giray Yaglikçi; Onur Mutlu,Programme,,ramulator2026c.txt
+3,2026,paper,Ramulator 2.1: A Composable Memory System Simulator for Modern DRAM Systems,Haocong Luo; Fatma Nisa Bostanci; Ataberk Olgun; Maria Makeenkova; Ziad Malik; Ipek Akdeniz; Onur Mutlu,Programme,,ramulator2026c.txt
+4,2026,session,Organizers,,,,ramulator2026d.txt
+4,2026,talk,Organizing committee,Fatma Nisa Bostanci (organizer); Ataberk Olgun (organizer); Haocong Luo (organizer); Ismail Emir Yuksel (organizer); Onur Mutlu (organizer),Organizers,,ramulator2026d.txt
+4,2026,session,Programme,,,,ramulator2026d.txt
+4,2026,talk,Tools for Evaluating Memory and Memory-Centric Computing,Onur Mutlu,Programme,,ramulator2026d.txt
+4,2026,talk,Introduction to Ramulator and Memory System Simulation + Research Highlights,Fatma Nisa Bostanci,Programme,,ramulator2026d.txt
+4,2026,talk,Ramulator 2.1 Introduction,Haocong Luo,Programme,,ramulator2026d.txt
+4,2026,talk,DRAM Bender Introduction + Research Highlights,Ataberk Olgun,Programme,,ramulator2026d.txt

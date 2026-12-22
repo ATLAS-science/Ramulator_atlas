@@ -1,0 +1,14 @@
+# Ramulator & DRAM Bender 2026 (3rd Ramulator & DRAM Bender), held with ICS 2026
+# source: https://events.safari.ethz.ch/ics26-ramulator-drambender/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii} [organizer]; Ataberk Olgun {Ataberk Olgun Dblpcifxfdff} [organizer]; Haocong Luo {Haocong Luo Dblpcggxbefa} [organizer]; Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid} [organizer]; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu} [organizer]
+@session Programme | 
+@talk Tools for Evaluating Memory and Memory-Centric Computing: DRAM, Storage, Virtual Memory | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk DRAM Bender (Introduction + Research Highlights) | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}
+@invited Realistic DRAM Timing for HLS: Closing the Memory Fidelity Gap with Ramulator-Backed Co-Simulation | Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}
+@talk Introduction to Ramulator and Memory System Simulation | Haocong Luo {Haocong Luo Dblpcggxbefa}
+@talk Deep Dive into Ramulator 2.1 | Haocong Luo {Haocong Luo Dblpcggxbefa}
+Extended Abstract: Re-Evaluating the Real-System Modeling Accuracy of Ramulator 2.0 | F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii}; Haocong Luo {Haocong Luo Dblpcggxbefa}; Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}; Maria Makeenkova {Maria Makeenkova Dblpecaxagad}; Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}; Abdullah Giray Yaglikçi {Abdullah Giray Yaglikçi Dblpbehxeabj}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+A Modern Large-Scale Memory Characterization Laboratory | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}; Haocong Luo {Haocong Luo Dblpcggxbefa}; Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid}; Fatma Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii}; Abdullah Giray Yaglikçi {Abdullah Giray Yaglikçi Dblpbehxeabj}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+Ramulator 2.1: A Composable Memory System Simulator for Modern DRAM Systems | Haocong Luo {Haocong Luo Dblpcggxbefa}; F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii}; Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}; Maria Makeenkova {Maria Makeenkova Dblpecaxagad}; Ziad Malik {Ziad Malik Dblpedjxiihi}; Ipek Akdeniz {Ipek Akdeniz Dblpeajxefai}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}

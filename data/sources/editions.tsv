@@ -1,0 +1,6 @@
+# One row per edition of Ramulator & DRAM Bender. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2026	1	asplos	March 22, 2026	Pittsburgh, PA, USA	https://events.safari.ethz.ch/asplos26-ramulator-drambender
+2	2026	2	isca	June 27, 2026	Raleigh, NC, USA	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+3	2026	3	ics	July 6, 2026	Belfast, UK	https://events.safari.ethz.ch/ics26-ramulator-drambender/
+4	2026	4	micro	October 31, 2026	Athens, Greece	https://events.safari.ethz.ch/micro26-ramulator-drambender/
