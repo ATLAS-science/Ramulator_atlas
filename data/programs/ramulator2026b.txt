@@ -1,0 +1,18 @@
+# Ramulator & DRAM Bender 2026 (2nd Ramulator & DRAM Bender), held with ISCA 2026
+# source: https://events.safari.ethz.ch/isca26-ramulator-drambender/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii} [organizer]; Ataberk Olgun {Ataberk Olgun Dblpcifxfdff} [organizer]; Haocong Luo {Haocong Luo Dblpcggxbefa} [organizer]; Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid} [organizer]; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu} [organizer]
+@session Programme | 
+@talk Tools for Evaluating Memory and Memory-Centric Computing: DRAM, Storage, Virtual Memory | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk Introduction to DRAM Bender and FPGA-Based Infrastructures for Memory Systems Research | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}
+@talk DRAM Operations under Cryogenic Temperatures: From Device Physics to DIMM-Level Behavior | Zhaoqiang Bai {Zhaoqiang Bai Dblpdjdxggcg}
+@talk Introduction to Ramulator and Memory System Simulation | F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii}
+@talk Introduction to Ramulator 2.1 | Haocong Luo {Haocong Luo Dblpcggxbefa}
+@talk Ramulator Research Highlights | F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii}
+@talk Rethinking Memory System Simulation for Speed, Modularity, and Coverage | Prashant Nair {Prashant Nair Dblpbfjxaahd}
+@talk From In-House Simulators to Ramulator and DRAM-Bender: Lessons and Implications | Jung Ho Ahn {Jung Ho Ahn Dblpaxjunghoahn}
+@talk ColumnDisturb: Understanding Column-based Read Disturbance in Real DRAM Chips and Implications for Future Systems | Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid}
+@talk DRAM Bender Hands-on session | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}
+@talk Ramulator 2.1 Hands-on session | Haocong Luo {Haocong Luo Dblpcggxbefa}

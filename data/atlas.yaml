@@ -1,0 +1,22 @@
+# Settings of the Ramulator & DRAM Bender atlas. Read by tools/build_atlas.py.
+id: ramulator
+short: "Ramulator & DRAM Bender"
+name: "Workshop and Tutorial on Ramulator and DRAM Bender"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/Ramulator_atlas
+site: https://atlas-science.github.io/Ramulator_atlas/
+intro: >-
+  Every circle is a person who took part in Ramulator & DRAM Bender, the Workshop and Tutorial on Ramulator and DRAM Bender:
+  a meeting on two free tools for studying computer memory: Ramulator imitates a memory in a program, DRAM Bender tests real memory chips.
+  It met four times in 2026: with ASPLOS, ISCA, ICS (the International Conference on Supercomputing) and MICRO.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://events.safari.ethz.ch/), the papers of the third edition also stand in dblp.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,45 @@
+# One row per programme item of Ramulator & DRAM Bender. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://events.safari.ethz.ch/asplos26-ramulator-drambender
+2026	talk	Organizing committee	F. Nisa Bostanci [organizer]#293/6888;Ataberk Olgun [organizer]#285/5355;Haocong Luo [organizer]#266/1450;Ismail Emir Yuksel [organizer]#264/5883;Onur Mutlu [organizer]#m/OnurMutlu	https://events.safari.ethz.ch/asplos26-ramulator-drambender
+2026	session	Programme		https://events.safari.ethz.ch/asplos26-ramulator-drambender
+2026	talk	Introduction to DRAM Bender and FPGA-based infrastructures	Onur Mutlu#m/OnurMutlu;Ataberk Olgun#285/5355	https://events.safari.ethz.ch/asplos26-ramulator-drambender
+2026	talk	DRAM Bender-enabled research highlights	Ataberk Olgun#285/5355	https://events.safari.ethz.ch/asplos26-ramulator-drambender
+2026	talk	DRAM Bender hardware and software overview	Ataberk Olgun#285/5355	https://events.safari.ethz.ch/asplos26-ramulator-drambender
+2026	talk	DRAM Bender example use demo	Ataberk Olgun#285/5355	https://events.safari.ethz.ch/asplos26-ramulator-drambender
+2026	talk	Attacking DNN Intelligence via Memory-Based Fault Injection	Ranyang Zhou#326/4361	https://events.safari.ethz.ch/asplos26-ramulator-drambender
+2026	talk	Introduction to Ramulator and memory system simulation	F. Nisa Bostanci#293/6888	https://events.safari.ethz.ch/asplos26-ramulator-drambender
+2026	talk	Ramulator-enabled research highlights	F. Nisa Bostanci#293/6888	https://events.safari.ethz.ch/asplos26-ramulator-drambender
+2026	talk	Our Experience with Ramulator and DRAM-Bender: Case Studies from DRAMScope and RoMe	Hwayong Nam#331/8145	https://events.safari.ethz.ch/asplos26-ramulator-drambender
+2026b	session	Organizers		https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	talk	Organizing committee	F. Nisa Bostanci [organizer]#293/6888;Ataberk Olgun [organizer]#285/5355;Haocong Luo [organizer]#266/1450;Ismail Emir Yuksel [organizer]#264/5883;Onur Mutlu [organizer]#m/OnurMutlu	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	session	Programme		https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	talk	Tools for Evaluating Memory and Memory-Centric Computing: DRAM, Storage, Virtual Memory	Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	talk	Introduction to DRAM Bender and FPGA-Based Infrastructures for Memory Systems Research	Ataberk Olgun#285/5355	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	talk	DRAM Operations under Cryogenic Temperatures: From Device Physics to DIMM-Level Behavior	Zhaoqiang Bai#393/6626	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	talk	Introduction to Ramulator and Memory System Simulation	F. Nisa Bostanci#293/6888	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	talk	Introduction to Ramulator 2.1	Haocong Luo#266/1450	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	talk	Ramulator Research Highlights	F. Nisa Bostanci#293/6888	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	talk	Rethinking Memory System Simulation for Speed, Modularity, and Coverage	Prashant Nair#159/0073	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	talk	From In-House Simulators to Ramulator and DRAM-Bender: Lessons and Implications	Jung Ho Ahn#a/JungHoAhn	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	talk	ColumnDisturb: Understanding Column-based Read Disturbance in Real DRAM Chips and Implications for Future Systems	Ismail Emir Yuksel#264/5883	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	talk	DRAM Bender Hands-on session	Ataberk Olgun#285/5355	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026b	talk	Ramulator 2.1 Hands-on session	Haocong Luo#266/1450	https://events.safari.ethz.ch/isca26-ramulator-drambender/
+2026c	session	Organizers		https://events.safari.ethz.ch/ics26-ramulator-drambender/
+2026c	talk	Organizing committee	F. Nisa Bostanci [organizer]#293/6888;Ataberk Olgun [organizer]#285/5355;Haocong Luo [organizer]#266/1450;Ismail Emir Yuksel [organizer]#264/5883;Onur Mutlu [organizer]#m/OnurMutlu	https://events.safari.ethz.ch/ics26-ramulator-drambender/
+2026c	session	Programme		https://events.safari.ethz.ch/ics26-ramulator-drambender/
+2026c	talk	Tools for Evaluating Memory and Memory-Centric Computing: DRAM, Storage, Virtual Memory	Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/ics26-ramulator-drambender/
+2026c	talk	DRAM Bender (Introduction + Research Highlights)	Ataberk Olgun#285/5355	https://events.safari.ethz.ch/ics26-ramulator-drambender/
+2026c	invited	Realistic DRAM Timing for HLS: Closing the Memory Fidelity Gap with Ramulator-Backed Co-Simulation	Antonino Tumeo#53/3654	https://events.safari.ethz.ch/ics26-ramulator-drambender/
+2026c	talk	Introduction to Ramulator and Memory System Simulation	Haocong Luo#266/1450	https://events.safari.ethz.ch/ics26-ramulator-drambender/
+2026c	talk	Deep Dive into Ramulator 2.1	Haocong Luo#266/1450	https://events.safari.ethz.ch/ics26-ramulator-drambender/
+2026c	paper	Extended Abstract: Re-Evaluating the Real-System Modeling Accuracy of Ramulator 2.0	F. Nisa Bostanci#293/6888;Haocong Luo#266/1450;Ataberk Olgun#285/5355;Maria Makeenkova#420/0603;Geraldo F. Oliveira#197/9584;Abdullah Giray Yaglikçi#147/4019;Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/ics26-ramulator-drambender/
+2026c	paper	A Modern Large-Scale Memory Characterization Laboratory	Ataberk Olgun#285/5355;Haocong Luo#266/1450;Ismail Emir Yuksel#264/5883;Fatma Nisa Bostanci#293/6888;Abdullah Giray Yaglikçi#147/4019;Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/ics26-ramulator-drambender/
+2026c	paper	Ramulator 2.1: A Composable Memory System Simulator for Modern DRAM Systems	Haocong Luo#266/1450;F. Nisa Bostanci#293/6888;Ataberk Olgun#285/5355;Maria Makeenkova#420/0603;Ziad Malik#439/8878;Ipek Akdeniz#409/4508;Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/ics26-ramulator-drambender/
+2026d	session	Organizers		https://events.safari.ethz.ch/micro26-ramulator-drambender/
+2026d	talk	Organizing committee	F. Nisa Bostanci [organizer]#293/6888;Ataberk Olgun [organizer]#285/5355;Haocong Luo [organizer]#266/1450;Ismail Emir Yuksel [organizer]#264/5883;Onur Mutlu [organizer]#m/OnurMutlu	https://events.safari.ethz.ch/micro26-ramulator-drambender/
+2026d	session	Programme		https://events.safari.ethz.ch/micro26-ramulator-drambender/
+2026d	talk	Tools for Evaluating Memory and Memory-Centric Computing	Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/micro26-ramulator-drambender/
+2026d	talk	Introduction to Ramulator and Memory System Simulation + Research Highlights	F. Nisa Bostanci#293/6888	https://events.safari.ethz.ch/micro26-ramulator-drambender/
+2026d	talk	Ramulator 2.1 Introduction	Haocong Luo#266/1450	https://events.safari.ethz.ch/micro26-ramulator-drambender/
+2026d	talk	DRAM Bender Introduction + Research Highlights	Ataberk Olgun#285/5355	https://events.safari.ethz.ch/micro26-ramulator-drambender/
